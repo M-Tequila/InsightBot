@@ -16,7 +16,7 @@ InsightBot is a Flask-based web application that scrapes news articles from mult
 
 1. **Clone the repo**  
    ```bash
-   git clone https://github.com/ugochukwu11-glitch/insightbot.git
+   git clone https://github.com/M-Tequila/InsightBot
    cd insightbot
 
 2. **Create a virtual environment**  
